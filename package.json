@@ -30,7 +30,7 @@
     "prepack": "npm run build",
     "start": "NODE_OPTIONS=--openssl-legacy-provider webpack-dev-server --inline --hot --content-base dist/",
     "server": "NODE_OPTIONS=--openssl-legacy-provider webpack-dev-server",
-    "postinstall": "bash w1-azure.sh"
+    "postinstall": "bash w1-azure-arm.sh"
   },
   "peerDependencies": {
     "jquery": ">= 2.1.3"
